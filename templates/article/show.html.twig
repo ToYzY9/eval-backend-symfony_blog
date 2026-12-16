@@ -10,6 +10,16 @@
             <th scope="col">Article</th>
             <td>{{ article.title }}</td>
             <td>{{ article.content }}</td>
+            <td>
+                <dl class="my-list">
+                    {% for category in article.categories %}
+
+                            <dt>Catégories</dt>
+                            <dd>{{ category.name }}</dd>
+
+                    {% endfor %}
+                </dl>
+            </td>
         </tr>
   </tbody>
 </table>
