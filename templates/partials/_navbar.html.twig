@@ -1,0 +1,14 @@
+{# templates/_navbar.html.twig #}
+<header class="site-header">
+  <nav aria-label="Navigation principale">
+    <a class="brand" href="{{ path('app_home')|default('#') }}">Blog CDA</a>
+
+    <ul class="nav-links">
+      <li><a href="{{ path('article_index')|default('#') }}">Articles</a></li>
+    </ul>
+
+    <form class="search-form" role="search" action="#" method="get">
+      <input type="search" name="q" placeholder="Type query" aria-label="Search">
+    </form>
+  </nav>
+</header>
