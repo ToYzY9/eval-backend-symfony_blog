@@ -108,7 +108,7 @@ final class ArticleController extends AbstractController
 
             return $this->redirectToRoute('article_index');
         }
-        
+
         return $this->render('article/delete.html.twig', [
             'article' => $article,
         ]);
