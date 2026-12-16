@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Mes articles{% endblock %}
+
+{% block body %}
+<h1>Details {{ article.title }}</h1>
+<table class="data-table">
+  <tbody>
+        <tr>
+            <th scope="col">Article</th>
+            <td>{{ article.title }}</td>
+            <td>{{ article.content }}</td>
+        </tr>
+  </tbody>
+</table>
+
+<p>
+    <button><a class="btn" href="{{ path("article_edit", {id: article.id}) }}">Edit</a></button>
+    <button><a class="btn" href="{{ path("article_delete", {id: article.id}) }}">Delete</a></button>
+</p>
+
+{% endblock %}
